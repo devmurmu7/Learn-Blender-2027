@@ -40,3 +40,26 @@ Pick one track and complete a mini-project in `projects/05-specialization/`:
 - [ ] **Animation & Rigging:** Dikko, CGDive, Pierrick Picaut (P2Design), Brian Kouhi
 - [ ] **Motion Graphics:** Ducky 3D, Polyfjord
 - [ ] **Geometry Nodes & VFX:** CGMatter / Default Cube, Erindale, Cartesian Caramel, InLight VFX
+
+
+
+# Curated Blender Resources (2027)
+
+## YouTube Channels by Category
+- **Beginner Basics:** Grant Abbitt (`@grabbitt`), Ryan King Art (`@RyanKingArt`)
+- **Modeling & Hard Surface:** Polygon Runway (`@polygonrunway`), Blender Secrets (`@BlenderSecrets`), CG Boost (`@cgboost`), DECODED VFX (`@DECODEDVFX`)
+- **Character Modeling:** Tom Grave (`@tomgrave3D`), Keelan Jon (`@KeelanJon`), Vivini CG (`@vivini_cg`), Dikko (`@Dikko`), SouthernShotty (`@SouthernShotty`)
+- **Sculpting:** SpeedChar (`@SpeedChar`), YanSculpts (`@yansculpts`)
+- **Materials, Texturing & Rendering:** Kaizen Tutorials (`@KaizenTutorials`), Gleb Alexandrov (`@GlebAlexandrov`), CG Cookie (`@cg_cookie`)
+- **Animation & Rigging:** Pierrick Picaut / P2Design (`@PierrickPicaut_P2DESIGN`), Dikko (`@Dikko`), CGDive (`@CGDive`), Brian Kouhi (`@BrianKouhi`)
+- **Motion Graphics:** Ducky 3D (`@TheDucky3D`), Polyfjord (`@Polyfjord`)
+- **Geometry Nodes & VFX:** Erindale (`@Erindale`), Cartesian Caramel (`@CartesianCaramel`), CGMatter / Default Cube (`@cgmatter` / `@defaultcube`), InLight VFX (`@InLightVFX`)
+
+## Recommended Paid Courses
+- **Mesh Modeling Fundamentals** — CG Cookie
+- **Master 3D Sculpting** — CG Boost
+- **Cinematic Lighting** — Creative Shrimp
+- **Alive! Animation Course** — P2Design
+- **Intro to Motion Graphics** — Ducky 3D
+- **Intro to Geometry Nodes** — CGMatter
+
